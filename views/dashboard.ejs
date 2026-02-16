@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body{
+      margin:0;
+      font-family:Arial;
+      background:linear-gradient(to right,#4facfe,#00f2fe);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+    }
+
+    .profile-card{
+      background:white;
+      padding:40px;
+      width:400px;
+      border-radius:15px;
+      text-align:center;
+      box-shadow:0 15px 40px rgba(0,0,0,0.2);
+    }
+
+    h1{
+      margin-bottom:20px;
+      color:#333;
+    }
+
+    p{
+      font-size:18px;
+      margin:10px 0;
+      color:#555;
+    }
+
+    span{
+      font-weight:bold;
+      color:#4facfe;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      padding:10px 20px;
+      background:#4facfe;
+      color:white;
+      border-radius:25px;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:black;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="profile-card">
+  <h1>Welcome <%= data.username %> 👋</h1>
+
+  <p>Email: <span><%= data.useremail %></span></p>
+  <p>Address: <span><%= data.useraddress %></span></p>
+
+  <a href="/" class="btn">Go Home</a>
+</div>
+
+</body>
+</html>
